@@ -1,0 +1,8 @@
+<svg xmlns="http://w3.org" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#1e293b"/>
+  <circle cx="230" cy="340" r="70" fill="#06b6d4" stroke="#fff" stroke-width="10"/>
+  <circle cx="570" cy="340" r="70" fill="#06b6d4" stroke="#fff" stroke-width="10"/>
+  <rect x="230" y="315" width="340" height="35" rx="15" fill="#f8fafc"/>
+  <text x="400" y="130" fill="#f8fafc" font-family="Arial" font-size="36" font-weight="bold" text-anchor="middle">SCRooter — Модель №6</text>
+  <text x="400" y="180" fill="#94a3b8" font-family="Arial" font-size="22" text-anchor="middle">Компактный гироскутер со встроенными динамиками</text>
+</svg>
