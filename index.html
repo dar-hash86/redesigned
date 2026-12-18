@@ -54,6 +54,10 @@
             <a href="elektrosamokat.html">Электросамокат</a>
             <a href="contacs.html">Контакты</a>
             <a href="consultants.html">Консультанты</a>
+            <div class="search-box">
+  <input type="text" id="searchInput" placeholder="Поиск по странице...">
+  <button onclick="searchPage()">Найти</button>
+</div>
         </nav>
         <div class="phone">+7 (228) 666-67-67</div>
         <div class="logo">SCRooter</div>
@@ -129,6 +133,17 @@
        title="Гироскутеры и электросамокаты в интернет-магазине SCRooter"
        style="max-width:100%; height:auto;">
 </div>
+    <script>
+function searchPage() {
+  const query = document.getElementById('searchInput').value;
+  if (!query) return;
+  // Встроенный поиск браузера по тексту страницы с подсветкой
+  if (!window.find(query)) {
+    alert('Ничего не найдено');
+  }
+}
+</script>
+
   <section class="company-subscribe">
         <div class="company-info">
             <!-- СЧ-запрос в h2 -->
