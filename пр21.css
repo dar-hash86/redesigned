@@ -1,3 +1,17 @@
+a {
+  color: #1a73e8; /* Обычный цвет ссылки */
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #d93025; /* Цвет при наведении курсора */
+}
+
+a:active {
+  color: #188038; /* Цвет в момент клика */
+}
+
 @media (max-width: 768px) {
     	    body {
     	        font-size: 16px;
